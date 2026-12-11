@@ -64,9 +64,6 @@ export const AnalyticsEvents = {
   CONTACT_GITHUB_CLICK: 'contact_github_click',
   CONTACT_WHATSAPP_CLICK: 'contact_whatsapp_click',
   
-  // Resume
-  RESUME_DOWNLOAD: 'resume_download',
-  
   // Navigation
   NAV_MENU_OPEN: 'nav_menu_open',
   SECTION_VIEW: 'section_view',

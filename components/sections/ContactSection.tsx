@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Mail, Calendar, ArrowUpRight, FileDown } from 'lucide-react';
+import { Mail, Calendar, ArrowUpRight } from 'lucide-react';
 import useReducedMotion from '@/hooks/useReducedMotion';
 import MagneticButton from '@/components/ui/MagneticButton';
 
@@ -41,7 +41,6 @@ const contactMethods = [
 ];
 
 const opportunities = [
-  "ML Engineering internships",
   "Freelance data science projects",
   "F1 analytics collaboration",
   "Guest speaking at tech events",
@@ -72,7 +71,7 @@ export default function ContactSection() {
             Let&apos;s Build<br />Something
           </h2>
           <p className="font-tech text-accent-foreground/80 max-w-xl">
-            Currently open to opportunities. Usually respond within 24 hours.
+            Collaborations and interesting data problems. Usually respond within 24 hours.
           </p>
         </div>
       </div>
@@ -119,15 +118,6 @@ export default function ContactSection() {
               >
                 <Mail aria-hidden="true" className="w-4 h-4" />
                 Start a Conversation
-              </MagneticButton>
-              <MagneticButton
-                href="/assets/resume-kanisius-bagaskara.pdf"
-                download
-                magneticStrength={0.2}
-                className="inline-flex min-h-12 items-center justify-center gap-2 border border-line-strong text-foreground font-tech uppercase tracking-wider px-6 rounded-md hover:bg-foreground/10 transition-colors"
-              >
-                <FileDown aria-hidden="true" className="w-4 h-4" />
-                Download CV
               </MagneticButton>
             </div>
 
