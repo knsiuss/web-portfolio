@@ -10,8 +10,8 @@ import MagneticButton from '@/components/ui/MagneticButton';
 const contactMethods = [
   {
     label: "Email",
-    value: "kanisius@novar.me",
-    href: "mailto:kanisius@novar.me",
+    value: "pkanisius.bagas@gmail.com",
+    href: "mailto:pkanisius.bagas@gmail.com",
   },
   {
     label: "LinkedIn",
@@ -112,7 +112,7 @@ export default function ContactSection() {
 
             <div className="flex flex-col sm:flex-row gap-3">
               <MagneticButton
-                href="mailto:kanisius@novar.me"
+                href="mailto:pkanisius.bagas@gmail.com"
                 magneticStrength={0.2}
                 className="inline-flex min-h-12 items-center justify-center gap-2 bg-accent text-accent-foreground font-tech uppercase tracking-wider px-6 rounded-md hover:brightness-110 transition-[filter]"
               >
@@ -139,7 +139,7 @@ export default function ContactSection() {
                 want changed.
               </p>
               <MagneticButton
-                href="mailto:kanisius@novar.me?subject=Website%20work"
+                href="mailto:pkanisius.bagas@gmail.com?subject=Website%20work"
                 magneticStrength={0.2}
                 className="inline-flex min-h-11 items-center justify-center gap-2 border border-line-strong text-foreground font-tech text-xs uppercase tracking-wider px-5 rounded-md hover:bg-foreground/10 transition-colors"
               >

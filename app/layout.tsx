@@ -90,7 +90,7 @@ const structuredData = {
       description: "ML Engineer & Data Scientist building real-time F1 analytics, ML systems, web applications, and 3D vision.",
       url: "https://kanisius.dev",
       image: "https://kanisius.dev/logo.svg",
-      email: "mailto:kanisius@novar.me",
+      email: "mailto:pkanisius.bagas@gmail.com",
       // Phone number intentionally omitted — it would be published in public JSON-LD
       // and trivially scraped by bots/spam. Email + LinkedIn are sufficient for contact.
       address: {

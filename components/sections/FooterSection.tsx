@@ -59,10 +59,10 @@ export default function FooterSection() {
               Contact
             </h2>
             <a
-              href="mailto:kanisius@novar.me"
+              href="mailto:pkanisius.bagas@gmail.com"
               className="inline-flex min-h-11 items-center font-tech text-sm md:text-base text-foreground hover:text-accent-text transition-colors mb-1.5 md:mb-2"
             >
-              kanisius@novar.me
+              pkanisius.bagas@gmail.com
             </a>
             <p className="font-tech text-xs md:text-sm text-muted">Jakarta, Indonesia</p>
           </div>

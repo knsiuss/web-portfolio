@@ -117,14 +117,14 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
 
           <div className="p-4 md:p-6 space-y-4 md:space-y-6">
             <motion.a
-              href="mailto:kanisius@novar.me"
+              href="mailto:pkanisius.bagas@gmail.com"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
               className="flex items-center justify-center gap-2 text-muted hover:text-accent-text transition-colors font-tech text-sm"
             >
               <Mail size={16} aria-hidden="true" />
-              <span>kanisius@novar.me</span>
+              <span>pkanisius.bagas@gmail.com</span>
             </motion.a>
 
             <motion.div

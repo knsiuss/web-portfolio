@@ -50,7 +50,7 @@ export default function Navigation({ onMenuOpen }: NavigationProps) {
       {/* RIGHT: Contact & Menu */}
       <div className="flex items-center gap-2 md:gap-4">
         <MagneticButton
-          href="mailto:kanisius@novar.me"
+          href="mailto:pkanisius.bagas@gmail.com"
           magneticStrength={0.2}
           className="hidden sm:flex bg-accent px-4 md:px-6 py-2 md:py-3 rounded-md font-lando text-sm md:text-lg tracking-wide items-center gap-2 hover:brightness-110 transition-all text-accent-foreground"
         >
@@ -59,7 +59,7 @@ export default function Navigation({ onMenuOpen }: NavigationProps) {
 
         {/* Mobile Contact Button (Icon only) */}
         <a
-          href="mailto:kanisius@novar.me"
+          href="mailto:pkanisius.bagas@gmail.com"
           className="sm:hidden w-11 h-11 bg-accent rounded-md flex items-center justify-center text-accent-foreground"
           aria-label="Email Kanisius"
         >
