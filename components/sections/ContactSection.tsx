@@ -125,6 +125,28 @@ export default function ContactSection() {
               <Calendar aria-hidden="true" className="w-4 h-4" />
               <span className="font-tech text-xs">Usually respond within 24 hours</span>
             </div>
+
+            {/* Site work fills the column the CV button left short. */}
+            <div className="mt-10 rounded-md border border-line bg-panel p-5">
+              <span className="font-tech text-[10px] uppercase tracking-[0.2em] text-faint">
+                Site work
+              </span>
+              <h3 className="font-lando text-xl uppercase mt-2 mb-3 text-foreground">
+                Site Needs Work
+              </h3>
+              <p className="font-tech text-sm text-muted mb-4">
+                A new build, a redesign, or a fine-tune on a live site. Send the URL and what you
+                want changed.
+              </p>
+              <MagneticButton
+                href="mailto:kanisius@novar.me?subject=Website%20work"
+                magneticStrength={0.2}
+                className="inline-flex min-h-11 items-center justify-center gap-2 border border-line-strong text-foreground font-tech text-xs uppercase tracking-wider px-5 rounded-md hover:bg-foreground/10 transition-colors"
+              >
+                <ArrowUpRight aria-hidden="true" className="w-4 h-4" />
+                Send Your URL
+              </MagneticButton>
+            </div>
           </motion.div>
 
           {/* Right - Contact Methods */}
